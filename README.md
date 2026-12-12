@@ -1,5 +1,7 @@
 # Sunshare Glory für Home Assistant – mit Boost-Laden und Boost-Automatik
 
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/) ![Version](https://img.shields.io/badge/Version-1.0.0-green) ![Lizenz](https://img.shields.io/badge/Lizenz-AGPL--3.0-blue)
+
 Eine Home-Assistant-Integration für den **Sunshare Glory** (Mikrowechselrichter mit Speicher fürs Balkonkraftwerk).
 Sie liest alle wichtigen Werte aus der Sunshare-Cloud, steuert die **Ausgangsleistung** und kann – als erste Integration – das **Boost-Laden** schalten: Der Glory lädt dann zusätzlich aus dem Netz bzw. aus dem Überschuss deiner anderen Anlage.
 Dazu kommt eine eingebaute **Boost-Automatik**, die bei Überschuss selbst startet und sicher wieder beendet.

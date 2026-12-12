@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunshare-Konto",
+        "description": "Melde dich mit den Zugangsdaten der Sunshare-App an. Tipp: Lege in der App ein zweites Konto an und teile den Glory damit – sonst meldet die Integration die Handy-App immer wieder ab.",
+        "data": {
+          "user_account": "E-Mail-Adresse",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Anmeldung fehlgeschlagen – E-Mail oder Passwort falsch.",
+      "cannot_connect": "Sunshare-Cloud nicht erreichbar.",
+      "no_devices": "In diesem Konto wurde kein Gerät gefunden."
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist schon eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Boost-Automatik",
+        "description": "Die Automatik startet Boost-Laden, wenn genug Überschuss da ist, und beendet es, wenn der Akku voll ist oder das Haus Strom aus dem Netz zieht. Einschalten über den Schalter „Boost-Automatik“.",
+        "data": {
+          "scan_interval": "Abfrageintervall",
+          "surplus_entity": "Messwert am Hausanschluss oder Überschuss-Sensor",
+          "surplus_invert": "Sensor misst Netzleistung (negativ = Einspeisung)",
+          "start_surplus_w": "Boost starten ab Überschuss",
+          "start_delay_min": "Überschuss muss so lange anliegen",
+          "start_max_soc": "Nur starten unter Ladestand",
+          "stop_soc": "Boost beenden bei Ladestand",
+          "stop_import_w": "Beenden bei Netzbezug über",
+          "stop_delay_s": "Netzbezug muss so lange anliegen",
+          "min_runtime_s": "Mindestlaufzeit des Boosts",
+          "lockout_min": "Sperrzeit nach dem Beenden",
+          "response_timeout_s": "Wartezeit auf Reaktion des Glory"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": {
+        "name": "PV-Eingang"
+      },
+      "pv1_power": {
+        "name": "PV-Eingang String 1"
+      },
+      "pv2_power": {
+        "name": "PV-Eingang String 2"
+      },
+      "ac_output": {
+        "name": "Ausgangsleistung aktuell"
+      },
+      "battery_power": {
+        "name": "Batterieleistung"
+      },
+      "load_power": {
+        "name": "Hausverbrauch"
+      },
+      "grid_power": {
+        "name": "Netzleistung"
+      },
+      "soc": {
+        "name": "Ladezustand"
+      },
+      "battery_temp": {
+        "name": "Batterietemperatur"
+      },
+      "remaining_energy": {
+        "name": "Restenergie"
+      },
+      "capacity": {
+        "name": "Nennkapazität"
+      },
+      "energy_today": {
+        "name": "Ertrag heute"
+      },
+      "energy_total": {
+        "name": "Gesamtertrag"
+      },
+      "co2_saved": {
+        "name": "Eingespartes CO2"
+      },
+      "discharge_limit": {
+        "name": "Entladegrenze"
+      },
+      "charge_limit": {
+        "name": "Ladegrenze"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "wifi_signal": {
+        "name": "WLAN-Signal"
+      }
+    },
+    "binary_sensor": {
+      "boost_charging": {
+        "name": "Lädt per Boost aus dem Netz"
+      }
+    },
+    "number": {
+      "output_power": {
+        "name": "Ausgangsleistung"
+      }
+    },
+    "switch": {
+      "boost": {
+        "name": "Boost-Laden"
+      },
+      "auto_boost": {
+        "name": "Boost-Automatik"
+      }
+    }
+  }
+}

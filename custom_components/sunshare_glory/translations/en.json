@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sunshare account",
+        "description": "Sign in with your Sunshare app credentials. Tip: create a second account in the app and share the Glory with it – otherwise the integration keeps logging out the phone app.",
+        "data": {
+          "user_account": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid credentials.",
+      "cannot_connect": "Cannot reach the Sunshare cloud.",
+      "no_devices": "No device found in this account."
+    },
+    "abort": {
+      "already_configured": "This account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Auto boost",
+        "description": "The automation starts boost charging when there is enough surplus and stops it when the battery is full or the house draws from the grid. Turn it on with the „Auto boost“ switch.",
+        "data": {
+          "scan_interval": "Update interval",
+          "surplus_entity": "Grid meter or surplus sensor",
+          "surplus_invert": "Sensor is grid power (negative = export)",
+          "start_surplus_w": "Start boost at surplus",
+          "start_delay_min": "Surplus must last",
+          "start_max_soc": "Only start below charge level",
+          "stop_soc": "Stop boost at charge level",
+          "stop_import_w": "Stop when grid import exceeds",
+          "stop_delay_s": "Grid import must last",
+          "min_runtime_s": "Minimum boost runtime",
+          "lockout_min": "Lockout after stopping",
+          "response_timeout_s": "Wait for Glory to react"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": {
+        "name": "PV input"
+      },
+      "pv1_power": {
+        "name": "PV input string 1"
+      },
+      "pv2_power": {
+        "name": "PV input string 2"
+      },
+      "ac_output": {
+        "name": "AC output"
+      },
+      "battery_power": {
+        "name": "Battery power"
+      },
+      "load_power": {
+        "name": "Home load"
+      },
+      "grid_power": {
+        "name": "Grid power"
+      },
+      "soc": {
+        "name": "State of charge"
+      },
+      "battery_temp": {
+        "name": "Battery temperature"
+      },
+      "remaining_energy": {
+        "name": "Remaining energy"
+      },
+      "capacity": {
+        "name": "Rated capacity"
+      },
+      "energy_today": {
+        "name": "Energy today"
+      },
+      "energy_total": {
+        "name": "Total energy"
+      },
+      "co2_saved": {
+        "name": "CO2 saved"
+      },
+      "discharge_limit": {
+        "name": "Discharge limit"
+      },
+      "charge_limit": {
+        "name": "Charge limit"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "wifi_signal": {
+        "name": "Wi-Fi signal"
+      }
+    },
+    "binary_sensor": {
+      "boost_charging": {
+        "name": "Boost charging from grid"
+      }
+    },
+    "number": {
+      "output_power": {
+        "name": "Output power"
+      }
+    },
+    "switch": {
+      "boost": {
+        "name": "Boost charging"
+      },
+      "auto_boost": {
+        "name": "Auto boost"
+      }
+    }
+  }
+}

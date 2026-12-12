@@ -1,0 +1,12 @@
+{
+  "domain": "sunshare_glory",
+  "name": "Sunshare Glory",
+  "codeowners": ["@bgoetze32-afk"],
+  "config_flow": true,
+  "documentation": "https://github.com/bgoetze32-afk/ha-sunshare-glory",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/bgoetze32-afk/ha-sunshare-glory/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
